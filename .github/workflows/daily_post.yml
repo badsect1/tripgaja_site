@@ -2,8 +2,10 @@ name: Daily Auto Post to WordPress
 
 on:
   schedule:
-    # 매일 UTC 01:00 (한국 시간 오전 10:00)에 실행
-    - cron: '0 1 * * *'
+    # 하루 3회 분산 실행 (한국 시간 09:22 / 15:22 / 21:22)
+    - cron: '22 0 * * *'
+    - cron: '22 6 * * *'
+    - cron: '22 12 * * *'
   # GitHub 웹에서 수동으로 "Run workflow" 버튼을 눌러 즉시 실행 가능
   workflow_dispatch:
 
